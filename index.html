@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yandry Briones, desarrollador web</title>
+<meta name="claude:search" content="Portafolio de Yandry Briones, desarrollador web full stack en Manta, Ecuador. Presenta tres sistemas para negocios: Inveko, Mis Flores y Mi Resto, y explica cómo trabaja. Diseño sobrio en blanco, gris y azul marino.">
+<meta name="description" content="Desarrollador web full stack en Manta, Ecuador. Creador de Inveko, facturación electrónica en uso en negocios reales.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23132c45'/><path d='M9 8l7 9 7-9M16 17v8' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--tinta:#17212b;--gris:#4a5764;--marino:#132c45;--azul:#1b4f7f;--suave:#f2f5f8;--linea:#d3dbe3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tinta);font:18px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.ancho{max-width:1140px;margin:auto;padding-inline:20px}
+h1,h2,h3{line-height:1.12;margin:0;text-wrap:balance;font-weight:700;letter-spacing:-.015em}
+h2{font-size:clamp(1.9rem,4vw,2.6rem)}
+h3{font-size:1.45rem}
+p{margin:0;text-wrap:pretty}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:4px}
+section{padding-block:64px;border-top:1px solid var(--linea)}
+:focus-visible{outline:3px solid #2f7fc4;outline-offset:3px}
+.boton{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:5px;font-weight:600;text-decoration:none;border:1px solid var(--azul);color:var(--azul);background:#fff}
+.boton:hover{background:var(--suave)}
+.boton.lleno{background:var(--azul);color:#fff}.boton.lleno:hover{background:#143e65}
+.botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media(min-width:900px){section{padding-block:92px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.portada{background:var(--marino);color:#fff}
+.portada .boton{border-color:#fff;color:#fff;background:none}.portada .boton:hover{background:#ffffff1f}
+.portada .boton.lleno{background:#fff;color:var(--marino)}.portada .boton.lleno:hover{background:#dfe8f0}
+.menu{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 16px;padding-block:12px}
+.menu nav{display:flex;gap:18px}
+.menu nav a{display:flex;align-items:center;min-height:44px}
+.hero{display:grid;gap:36px;padding-block:32px 56px}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.6rem)}
+.hero p{font-size:1.2rem;max-width:33em;margin-top:18px;color:#dfe8f0}
+.papeles{position:relative;height:400px;max-width:440px;width:100%;justify-self:center}
+.papel{position:absolute;display:block;text-decoration:none;background:#fff;color:var(--tinta);font:15px/1.45 "Courier Prime",monospace;padding:16px;box-shadow:0 10px 26px #0006;transition:transform .2s}
+.papel:hover,.papel:focus-visible{transform:translateY(-6px);z-index:4}
+.papel b{display:block;font-size:17px}
+.papel span{display:flex;justify-content:space-between;gap:10px}
+.papel hr{border:0;border-top:1px dashed #7a8794;margin:8px 0}
+.factura{width:54%;left:0;top:0;z-index:1}
+.ramo{width:44%;right:0;top:78px;border-radius:8px;text-align:center;z-index:2;font-family:inherit}
+.ramo img{width:80px;height:80px;border-radius:18px;margin:0 auto 8px}
+.cocina{width:54%;left:5%;top:226px;background:#e6edf4;z-index:3}
+@media(min-width:900px){.hero{grid-template-columns:1.2fr 1fr;align-items:center;padding-block:48px 84px}}
+</style>
+<header class="portada">
+  <div class="ancho">
+    <div class="menu">
+      <strong>Yandry Briones</strong>
+      <nav aria-label="Principal"><a href="#proyectos">Proyectos</a><a href="#trabajo">Cómo trabajo</a><a href="#contacto">Contacto</a></nav>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>Desarrollo sistemas web que los negocios usan todos los días</h1>
+        <p>Soy ingeniero en Tecnologías de la Información y desarrollador full stack en Manta, Ecuador. Creé Inveko, un sistema de facturación electrónica que lleva 3 meses en uso en 2 negocios.</p>
+        <div class="botones">
+          <a class="boton lleno" href="#proyectos">Ver proyectos</a>
+          <a class="boton" href="cv.pdf">Descargar CV</a>
+        </div>
+      </div>
+      <div class="papeles">
+        <a class="papel factura" href="#inveko">
+          <b>Factura</b>Inveko<hr>
+          <span>3 Camiseta <i>18,00</i></span>
+          <span>2 Gorra <i>12,00</i></span>
+          <span>IVA 15% <i>4,50</i></span><hr>
+          <span><b>Total</b><b>$34,50</b></span>
+        </a>
+        <a class="papel ramo" href="#misflores">
+          <img src="img/misflores.jpg" alt="" width="80" height="80">
+          <strong>Tienes flores</strong><br>Escanea y mira tu jardín
+        </a>
+        <a class="papel cocina" href="#mi-resto">
+          <b>Mesa 3</b>Cocina, Mi Resto<hr>
+          2 Encebollado<br>&nbsp; sin cebolla<br>2 Limonada
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="proyectos">
+<style>
+.cab{display:grid;gap:28px}
+.titulo{display:flex;align-items:center;gap:16px}
+.titulo img{width:60px;height:60px;border-radius:14px}
+.cab p{font-size:1.15rem;margin-top:18px;max-width:36em}
+.puntos{margin:0;padding:0;list-style:none}
+.puntos li{padding:11px 0;border-top:1px solid var(--linea)}
+.puntos li:first-child{border-top:0;padding-top:0}
+.puntos b{display:block}
+.gris{background:var(--suave)}
+.pagina{display:grid;gap:24px;margin-top:40px;align-items:center}
+.pagina h3{margin-bottom:10px}
+.vista{position:relative;display:grid;place-items:center;aspect-ratio:1200/630;border-radius:8px;overflow:hidden;background:#e3eaf1;border:1px solid var(--linea)}
+.vista .marca{width:22%;border-radius:18%}
+.vista .captura{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.vista .captura.lista{opacity:1}
+@media(min-width:900px){
+.cab{grid-template-columns:1.1fr 1fr;gap:64px}
+.pagina{grid-template-columns:1.3fr 1fr;gap:44px;margin-top:56px}
+}
+</style>
+
+<section id="inveko" style="border:0">
+  <div class="ancho">
+    <div class="cab">
+      <div>
+        <div class="titulo"><img src="img/inveko.png" alt="" width="60" height="60"><h2>Inveko</h2></div>
+        <p>Facturación electrónica e inventario para negocios de Ecuador. Cada venta se autoriza en el SRI, descuenta el stock y entra al cuadre de caja.</p>
+        <p><strong>Es mi mayor logro:</strong> 3 meses en uso en 2 negocios, sin fallas reportadas y según la normativa del SRI.</p>
+      </div>
+      <ul class="puntos">
+        <li><b>Mi trabajo</b>Análisis, desarrollo, puesta en línea y soporte.</li>
+        <li><b>Conexión con el SRI</b>Firma cada comprobante. Si el SRI no responde, lo reintenta solo.</li>
+        <li><b>Control</b>Kardex, caja, permisos por rol y registro de quién cambió qué.</li>
+        <li><b>Datos separados</b>Cada empresa tiene su propia base de datos.</li>
+        <li><b>Tecnologías</b>Python, Flask, PostgreSQL, JavaScript y Linux.</li>
+      </ul>
+    </div>
+    <div class="pagina">
+      <a class="vista" href="https://invekoec.com" aria-label="Abrir la página de Inveko">
+        <img class="marca" src="img/inveko.png" alt="">
+        <img class="captura" data-src="https://invekoec.com/og.png" alt="">
+      </a>
+      <div>
+        <h3>Su página cuenta un día de tienda</h3>
+        <p>Quien la visita acompaña un pedido desde las 7:45 hasta el cierre de caja y ve qué hace el sistema en cada paso.</p>
+        <div class="botones"><a class="boton lleno" href="https://invekoec.com">Visitar invekoec.com</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gris" id="misflores">
+  <div class="ancho">
+    <div class="cab">
+      <div>
+        <div class="titulo"><img src="img/misflores.jpg" alt="" width="60" height="60"><h2>Mis Flores</h2></div>
+        <p>Programa para florerías: pedidos, stock y tienda en línea. Cada ramo sale con un código QR que planta esas flores en un jardín virtual.</p>
+      </div>
+      <ul class="puntos">
+        <li><b>Mi trabajo</b>Idea, desarrollo y puesta en línea.</li>
+        <li><b>Un jardín con reglas</b>Las flores viven 7 días, o hasta 15 si se riegan. La lluvia real también cuenta.</li>
+        <li><b>Una tienda por florería</b>Cada negocio tiene su propia dirección, catálogo y clientes.</li>
+        <li><b>Tecnologías</b>Python, Flask, SQLAlchemy, PostgreSQL y Three.js.</li>
+      </ul>
+    </div>
+    <div class="pagina">
+      <a class="vista" href="https://misfloresec.com" aria-label="Abrir la página de Mis Flores">
+        <img class="marca" src="img/misflores.jpg" alt="">
+        <img class="captura" data-src="https://misfloresec.com/img/og-misflores-tulipan-2.jpg" alt="">
+      </a>
+      <div>
+        <h3>Su página deja probar el jardín</h3>
+        <p>Se puede recibir un ramo, regarlo y ver pasar los días antes de registrarse.</p>
+        <div class="botones">
+          <a class="boton lleno" href="https://misfloresec.com">Visitar misfloresec.com</a>
+          <a class="boton" href="https://demo.misfloresec.com/demo">Abrir el panel de ejemplo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pantallas{display:grid;gap:28px;margin-top:40px}
+.pantallas figure{margin:0}
+.pantallas img{border-radius:8px;border:1px solid var(--linea);width:100%;height:auto}
+.pantallas figcaption{margin-top:10px;color:var(--gris)}
+.pantallas .movil{max-width:270px}
+@media(min-width:760px){.pantallas{grid-template-columns:1fr 1fr 232px;margin-top:56px}}
+</style>
+<section id="mi-resto">
+  <div class="ancho">
+    <div class="cab">
+      <div>
+        <div class="titulo"><img src="img/mi-resto.svg" alt="" width="60" height="60"><h2>Mi Resto</h2></div>
+        <p>Pedidos, cocina y caja para restaurantes, pensado para que varias personas trabajen a la vez sin pisarse. Proyecto personal, desarrollado con apoyo de IA.</p>
+        <div class="botones"><a class="boton lleno" href="https://github.com/YandryJBM/mi-resto">Ver el código en GitHub</a></div>
+      </div>
+      <ul class="puntos">
+        <li><b>Sin pedidos repetidos</b>Un doble toque o una mala conexión no crean dos pedidos.</li>
+        <li><b>Sin choques en cocina</b>Si dos cocinas toman el mismo pedido, solo una lo consigue.</li>
+        <li><b>Cuentas que cuadran</b>Cada pedido se cobra una vez, y la caja no cierra con pedidos pendientes.</li>
+        <li><b>Tecnologías</b>Angular, Node.js, NestJS, TypeORM y PostgreSQL.</li>
+      </ul>
+    </div>
+    <div class="pantallas">
+      <figure><img src="img/mi-resto-cocina.webp" width="1400" height="764" loading="lazy" alt="Pantalla de cocina con pedidos por preparar, en preparación y listos"><figcaption>Cada cocina ve qué está libre y quién prepara lo demás.</figcaption></figure>
+      <figure><img src="img/mi-resto-caja.webp" width="1400" height="764" loading="lazy" alt="Pantalla de caja con ventas por método de pago, efectivo esperado y últimos movimientos"><figcaption>La caja suma sola y guarda cada movimiento.</figcaption></figure>
+      <figure class="movil"><img src="img/mi-resto-salon.webp" width="600" height="1077" loading="lazy" alt="Salón en el celular con mesas libres, ocupadas y un pedido listo"><figcaption>El mesero usa el celular.</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.pasos{margin:32px 0 0;padding:0;list-style:none;display:grid;gap:24px}
+.pasos h3{font-size:1.2rem;margin-bottom:6px}
+@media(min-width:760px){.pasos{grid-template-columns:repeat(2,1fr);gap:32px 56px}}
+</style>
+<section class="gris" id="trabajo">
+  <div class="ancho">
+    <h2>Cómo trabajo</h2>
+    <ol class="pasos">
+      <li><h3>Entiendo el negocio</h3><p>Qué se vende, quién usa el sistema y dónde se pierde tiempo o dinero.</p></li>
+      <li><h3>Diseño los datos y las reglas</h3><p>Defino qué no puede pasar, como cobrar dos veces, antes de dibujar las pantallas.</p></li>
+      <li><h3>Desarrollo con IA y reviso</h3><p>Llevo 3 años usando y desarrollando con IA. Hoy trabajo con Claude, ChatGPT y Codex, y reviso cada cambio.</p></li>
+      <li><h3>Pruebo, publico y acompaño</h3><p>Pruebas automáticas, control de versiones, copias de seguridad y soporte a quienes lo usan.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.yo{display:grid;gap:32px}
+.yo .foto{width:200px;height:auto;border-radius:8px}
+.yo p{margin-top:14px;max-width:36em}
+.yo dl{margin:24px 0 0}
+.yo dl div{border-top:1px solid var(--linea);padding:11px 0}
+.yo dt{font-weight:600}.yo dd{margin:0}
+@media(min-width:760px){.yo{grid-template-columns:240px 1fr;gap:56px}.yo .foto{width:240px}.yo dl div{display:grid;grid-template-columns:170px 1fr}}
+</style>
+<section id="contacto">
+  <div class="ancho yo">
+    <img class="foto" src="img/yandry.jpg" width="480" height="600" alt="Yandry Briones">
+    <div>
+      <h2>Contacto</h2>
+      <p>También doy soporte técnico a negocios con varias sucursales, así que conozco el sistema y los equipos donde se usa.</p>
+      <dl>
+        <div><dt>Formación</dt><dd>Ingeniero en Tecnologías de la Información, Universidad Laica Eloy Alfaro de Manabí</dd></div>
+        <div><dt>Ubicación</dt><dd>Manta, Ecuador</dd></div>
+        <div><dt>Correo</dt><dd><a href="mailto:yandrybriones20@gmail.com">yandrybriones20@gmail.com</a></dd></div>
+      </dl>
+      <div class="botones">
+        <a class="boton lleno" href="https://wa.me/593979183488">Escribir por WhatsApp</a>
+        <a class="boton" href="https://github.com/YandryJBM">Ver mi GitHub</a>
+        <a class="boton" href="cv.pdf">Descargar CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Usa la imagen oficial de cada página; si no carga, queda el logo.
+  for (const img of document.querySelectorAll('.captura')) {
+    img.onload = () => img.classList.add('lista');
+    img.src = img.dataset.src;
+  }
+</script>
+</body>
+</html>

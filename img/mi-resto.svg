@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mi Resto">
+  <rect width="64" height="64" rx="14" fill="#12312d"/>
+  <rect x="28" y="12" width="8" height="8" rx="4" fill="#f0a63a"/>
+  <path d="M10 42a22 20 0 0 1 44 0z" fill="#fff"/>
+  <path d="M22 42v-9l5-4 5 5 5-5 5 4v9h-5v-6l-5 5-5-5v6z" fill="#12312d"/>
+  <rect x="8" y="45" width="48" height="7" rx="3.5" fill="#fff"/>
+</svg>
