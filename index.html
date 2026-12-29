@@ -187,19 +187,20 @@ section{padding-block:64px;border-top:1px solid var(--linea)}
     <div class="cab">
       <div>
         <div class="titulo"><img src="img/mi-resto.svg" alt="" width="60" height="60"><h2>Mi Resto</h2></div>
-        <p>Pedidos, cocina y caja para restaurantes, pensado para que varias personas trabajen a la vez sin pisarse. Proyecto personal, desarrollado con apoyo de IA.</p>
+        <p>Sistema para restaurantes con varias sucursales: salón, cocina, caja, inventario con recetas, compras y reportes. Proyecto personal, desarrollado con apoyo de IA.</p>
         <div class="botones"><a class="boton lleno" href="https://github.com/YandryJBM/mi-resto">Ver el código en GitHub</a></div>
       </div>
       <ul class="puntos">
-        <li><b>Sin pedidos repetidos</b>Un doble toque o una mala conexión no crean dos pedidos.</li>
-        <li><b>Sin choques en cocina</b>Si dos cocinas toman el mismo pedido, solo una lo consigue.</li>
+        <li><b>Varias personas a la vez</b>Un doble toque no repite un pedido, y dos cocineros no pueden tomar el mismo.</li>
         <li><b>Cuentas que cuadran</b>Cada pedido se cobra una vez, y la caja no cierra con pedidos pendientes.</li>
+        <li><b>Costo de cada plato</b>La receta descuenta el inventario y avisa cuando un plato deja poco margen.</li>
+        <li><b>Pruebas</b>Lanzan pedidos, cobros y traslados simultáneos contra PostgreSQL.</li>
         <li><b>Tecnologías</b>Angular, Node.js, NestJS, TypeORM y PostgreSQL.</li>
       </ul>
     </div>
     <div class="pantallas">
-      <figure><img src="img/mi-resto-cocina.webp" width="1400" height="764" loading="lazy" alt="Pantalla de cocina con pedidos por preparar, en preparación y listos"><figcaption>Cada cocina ve qué está libre y quién prepara lo demás.</figcaption></figure>
-      <figure><img src="img/mi-resto-caja.webp" width="1400" height="764" loading="lazy" alt="Pantalla de caja con ventas por método de pago, efectivo esperado y últimos movimientos"><figcaption>La caja suma sola y guarda cada movimiento.</figcaption></figure>
+      <figure><img src="img/mi-resto-cocina.webp" width="1400" height="815" loading="lazy" alt="Pantalla de cocina con comandas por preparar, en preparación y listas, con sus minutos de espera"><figcaption>Cada estación ve su parte del pedido y cuánto lleva esperando.</figcaption></figure>
+      <figure><img src="img/mi-resto-reportes.webp" width="1400" height="815" loading="lazy" alt="Reporte de ventas de 7 días con platos más vendidos y ventas por día"><figcaption>El dueño ve ventas y ganancia de todas las sucursales. Datos de ejemplo.</figcaption></figure>
       <figure class="movil"><img src="img/mi-resto-salon.webp" width="600" height="1077" loading="lazy" alt="Salón en el celular con mesas libres, ocupadas y un pedido listo"><figcaption>El mesero usa el celular.</figcaption></figure>
     </div>
   </div>
